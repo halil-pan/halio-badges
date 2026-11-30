@@ -1,8 +1,8 @@
 {
   "build": {
-    "value": "passing",
-    "status": "success",
-    "source": "https://github.com/halil-pan/halio-badges/actions/runs/46346669169"
+    "value": "running",
+    "status": "neutral",
+    "source": "https://github.com/halil-pan/halio-badges/actions/runs/46346893509"
   },
   "npm": {
     "value": "v4.6.0",
