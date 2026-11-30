@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "signature": { "name": "HL", "message": "open source", "url": "https://github.com/your-name" },
+  "github": { "repository": "your-name/your-project", "branch": "main", "workflow": "test.yml", "workflowName": "Test" },
+  "npm": { "package": "", "tag": "latest", "label": "npm" },
+  "license": { "text": "MIT", "url": "" },
+  "extra": [
+    { "id": "docs", "label": "docs", "value": "guide", "url": "https://example.com" },
+    { "id": "platform", "label": "platform", "value": "web", "url": "https://example.com" }
+  ],
+  "outputDir": ".badges",
+  "markdownStyle": "github",
+  "palette": {
+    "light": { "accent": "#0369A1", "ink": "#075985", "subtle": "#E9F6FF", "onAccent": "#FFFFFF" },
+    "dark": { "accent": "#38BDF8", "ink": "#C9EDFF", "subtle": "#142E42", "onAccent": "#082F49" }
+  }
+}

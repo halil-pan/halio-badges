@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "signature": { "name": "HL", "message": "open source", "url": "https://github.com/halil-pan" },
+  "github": { "repository": "halil-pan/halio-badges", "branch": "main", "workflow": "ci.yml", "workflowName": "CI" },
+  "npm": { "package": "shiki", "tag": "latest", "label": "npm demo" },
+  "license": { "text": "MIT", "url": "https://github.com/halil-pan/halio-badges/blob/main/LICENSE" },
+  "extra": [],
+  "outputDir": ".badges",
+  "assetBaseUrl": "",
+  "markdownStyle": "github"
+}

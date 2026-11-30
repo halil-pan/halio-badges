@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "signature": { "name": "HL", "message": "open source", "url": "" },
+  "github": { "repository": "your-name/your-project", "branch": "main", "workflow": "ci.yml", "workflowName": "CI" },
+  "npm": { "package": "your-package", "tag": "latest", "label": "npm" },
+  "license": { "text": "MIT", "url": "" },
+  "extra": [],
+  "outputDir": ".badges",
+  "assetBaseUrl": "",
+  "markdownStyle": "github"
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Halio：清爽海蓝的 README 徽章。手动配置、Agent Skill 与在线编辑共用一套生成器。">
+  <title>Halio badges — 给 README 一点海蓝</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead"><a class="wordmark" href="./">halio<span>badges</span></a><nav aria-label="主导航"><a href="https://github.com/halil-pan/halio-badges">GitHub</a><a href="https://github.com/halil-pan/halio-badges#agent-skill">Agent Skill</a></nav></header>
+  <main>
+    <section class="intro"><div class="eyebrow">OCEAN BLUE / README BADGES</div><h1>给 README 一点海蓝。</h1><p>改文字，选数据来源，把白天和夜间一起带走。</p></section>
+    <div class="workspace">
+      <form id="editor" class="editor" novalidate>
+        <h2>编辑徽章</h2><p class="muted">从你的署名开始。</p>
+        <div class="two-fields"><label>署名<input id="name" maxlength="32" autocomplete="off"></label><label>右侧文字<input id="message" maxlength="64" autocomplete="off"></label></div>
+        <label>GitHub 仓库<input id="repository" placeholder="owner/repo" autocomplete="off" spellcheck="false"></label>
+        <div class="two-fields"><label>流水线文件<input id="workflow" placeholder="ci.yml" spellcheck="false"></label><label>流水线名称<input id="workflowName" placeholder="CI" spellcheck="false"></label></div>
+        <p class="field-help">名称对应工作流里的 name，文件对应 .github/workflows 下的文件。</p>
+        <label>监测分支<input id="branch" placeholder="main" spellcheck="false"></label>
+        <label>npm 包名<input id="npmPackage" placeholder="留空可隐藏 npm 徽章" autocomplete="off" spellcheck="false"></label>
+        <p class="field-help" id="npm-source"></p>
+        <details><summary>更多设置</summary>
+          <div class="two-fields"><label>npm 标签<input id="npmTag" spellcheck="false"></label><label>npm 徽章标题<input id="npmLabel"></label></div>
+          <label>署名链接<input id="signatureUrl" type="url" spellcheck="false"></label>
+          <div class="two-fields"><label>许可证文字<input id="license"></label><label>输出目录<input id="outputDir" spellcheck="false"></label></div>
+          <div class="two-fields"><label>白天强调色<input id="lightColor" type="color"></label><label>夜间强调色<input id="darkColor" type="color"></label></div>
+          <label>README 明暗切换<select id="markdownStyle"><option value="github">跟随 GitHub 主题</option><option value="picture">picture：跟随系统偏好</option></select></label>
+        </details>
+        <p id="validation" class="error" role="alert" hidden></p>
+      </form>
+      <section class="results" aria-label="徽章预览与导出">
+        <div class="preview-top"><div><h2>同一套，两个时刻。</h2><p class="muted">署名放大 2 倍；数据徽章保留实际尺寸。</p></div><button id="refresh" type="button">刷新实时数据</button></div>
+        <div class="previews"><section class="preview day"><div class="theme-title"><h3>白天</h3><span>DAYLIGHT</span></div><div id="light-signature" class="signature-preview"></div><div id="light-stats" class="stats-preview"></div></section><section class="preview night"><div class="theme-title"><h3>夜间</h3><span>AFTER DARK</span></div><div id="dark-signature" class="signature-preview"></div><div id="dark-stats" class="stats-preview"></div></section></div>
+        <div class="data-status" id="data-status" role="status" aria-live="polite">正在准备预览。</div>
+        <div class="export-bar"><button id="download-template" class="primary" type="button">下载完整模板</button><button id="download-config" type="button">导出配置</button><button id="import-config" type="button">导入配置</button><input type="file" accept="application/json,.json" id="import-file" hidden></div>
+        <p class="export-note">模板包含 SVG、配置和自动更新工作流。放进仓库后，手动修改或让 Agent 编辑都使用同一份配置。</p>
+        <section class="markdown-section"><div class="section-heading"><h3>README 代码</h3><button id="copy-markdown" type="button">复制代码</button></div><p class="muted">先把下载的文件提交到配置中的分支，再粘贴下面的代码。</p><textarea id="markdown" readonly aria-label="README 徽章代码" spellcheck="false"></textarea></section>
+        <details class="json-section"><summary>直接编辑 JSON 配置</summary><textarea id="json-config" aria-label="JSON 配置" spellcheck="false"></textarea><button id="apply-json" type="button">应用 JSON</button><p class="field-help">额外静态徽章、独立图片地址等选项可在这里编辑。结构与命令行、Skill 完全相同。</p></details>
+        <p id="notice" class="notice" role="status"></p>
+      </section>
+    </div>
+    <section class="how-it-works"><h2>选一种顺手的方式。</h2><div><article><h3>自己改</h3><p>编辑配置，运行生成命令。文字、配色与数据源都能调整。</p></article><article><h3>交给 Agent</h3><p>安装 Skill 后说明需求，Agent 会读取项目已有信息，补问缺少的内容。</p></article><article><h3>在线编辑</h3><p>浏览器里看效果，导出同样的文件。流水线变化时更新状态，每 6 小时检查 npm 版本。</p></article></div></section>
+  </main>
+  <footer><span>潮线样式 · 纯文字 · 自动适配明暗</span><a href="https://github.com/halil-pan/halio-badges/blob/main/LICENSE">MIT License</a></footer>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Halio README Badges"
+  short_description: "生成海蓝色 README 徽章，支持流水线、npm 和明暗主题自动更新"
+  default_prompt: "使用 $halio-badges 为当前项目生成潮线风格徽章，先读取项目配置，只向我补问缺少的信息。"
+policy:
+  allow_implicit_invocation: true
