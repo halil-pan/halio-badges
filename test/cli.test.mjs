@@ -11,7 +11,7 @@ import { zipFiles } from '../src/zip.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const cli = path.join(root, 'bin/halio.mjs');
-const runtimeNames = ['package.json', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
+const runtimeNames = ['package.json', 'LICENSE', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
 const runtime = Object.fromEntries(await Promise.all(runtimeNames.map(async name => [name, await readFile(path.join(root, name), 'utf8')])));
 const config = normalizeConfig({ ...DEFAULT_CONFIG, github: { ...DEFAULT_CONFIG.github, repository: 'example/project' }, npm: { package: 'test-package' } });
 

@@ -8,7 +8,7 @@ import { fetchState } from '../src/data.mjs';
 import { consumerFiles, updateWorkflow } from '../src/template.mjs';
 
 const PACKAGE = fileURLToPath(new URL('../', import.meta.url));
-const RUNTIME_FILES = ['package.json', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
+const RUNTIME_FILES = ['package.json', 'LICENSE', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
 const HELP = `Halio badges — ocean-blue, logo-free README badges
 
 Node.js 22+. No npm dependencies or hosted badge service required.

@@ -6,7 +6,7 @@ import { updateWorkflow } from '../src/template.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const check = process.argv.includes('--check');
-const runtimeNames = ['package.json', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
+const runtimeNames = ['package.json', 'LICENSE', 'bin/halio.mjs', 'src/core.mjs', 'src/data.mjs', 'src/template.mjs'];
 const runtime = Object.fromEntries(await Promise.all(runtimeNames.map(async name => [name, await readFile(path.join(root, name), 'utf8')])));
 const config = normalizeConfig(JSON.parse(await readFile(path.join(root, 'halio.config.json'), 'utf8')));
 const generated = Object.fromEntries(Object.entries(runtime).map(([name, content]) => [`skills/halio-badges/assets/runtime/${name}`, content]));
